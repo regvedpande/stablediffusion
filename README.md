@@ -1,8 +1,21 @@
+![Diffusion Studio — TEXT-TO-IMAGE LAB](docs/portfolio/cover.svg)
+
 # Diffusion Studio | Stable Diffusion Image Generator
 
-**Python · Diffusers · PyTorch · Gradio**
+`Python` &nbsp; `Diffusers` &nbsp; `PyTorch` &nbsp; `Gradio`
 
 A configurable text-to-image experiment with a local Gradio interface and command-line generation.
+
+[Local setup](#local-setup) · [Command line](#command-line) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| AI experiment | What to explore |
+| :--- | :--- |
+| **Gradio interface** | CLI generation |
+| **Device and seed configuration** | See the implementation and project-specific notes below. |
 
 ## Local setup
 
@@ -35,3 +48,7 @@ Set the model and device in [config/config.yaml](config/config.yaml), or overrid
 Generated output depends on model, compute resources and software versions. Review model-specific license terms before deploying or distributing generated outputs.
 
 [LICENSE](LICENSE)
+
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
