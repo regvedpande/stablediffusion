@@ -2,6 +2,8 @@
 
 # Diffusion Studio | Stable Diffusion Image Generator
 
+[![Python syntax](https://github.com/regvedpande/stablediffusion/actions/workflows/ci-checks.yml/badge.svg)](https://github.com/regvedpande/stablediffusion/actions/workflows/ci-checks.yml)
+
 `Python` &nbsp; `Diffusers` &nbsp; `PyTorch` &nbsp; `Gradio`
 
 A configurable text-to-image experiment with a local Gradio interface and command-line generation.
