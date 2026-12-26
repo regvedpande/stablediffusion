@@ -1,5 +1,26 @@
+# Stable Diffusion | Image Generation
 
-# Stable Diffusion Image Generator
+**Python · Diffusers · Gradio**
+
+A text-to-image generation experiment with model configuration, command-line and Gradio entry points.
+
+## Start here
+
+Configure model access and compute device; generation depends on available memory and model weights.
+
+| Code & documentation | Where to start |
+| --- | --- |
+| Core entry point | [app.py](app/app.py) |
+| Implementation reference | [main.py](main.py) |
+| Implementation reference | [config.yaml](config/config.yaml) |
+| Implementation reference | [requirements.txt](requirements.txt) |
+| Additional reference | [experiment.ipynb](notebooks/experiment.ipynb) |
+
+> Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
+
+---
+
+## Detailed project notes
 
 This project is a Stable Diffusion-based image generator using `diffusers`, `Gradio`, and `PyTorch`.
 
